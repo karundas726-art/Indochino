@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Fashion Landing Page</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      overflow-x: hidden;
+    }
+
+    /* HERO SECTION */
+
+    .hero {
+       background: #5e82bd; 
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 100px 0;
+      position: relative;
+    }
+
+    .loog{
+    background: white;
+    padding: 15px 0;
+    
+}
+
+.logo{
+    display: inline-block;
+    /* background: white; */
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #222;
+}
+
+.logo span{
+    display: block;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+    .hero-img img {
+      width: 100%;
+      max-width: 500px;
+      height: auto;
+      object-fit: contain;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0px);
+      }
+
+      50% {
+        transform: translateY(-15px);
+      }
+
+      100% {
+        transform: translateY(0px);
+      }
+    }
+
+    .hero-content h2 {
+      color: white;
+      font-size: 55px;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .hero-content p {
+      color: white;
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    .small-line {
+      width: 100%;
+      max-width: 520px;
+      height: 3px;
+      background: white;
+      margin: 25px 0;
+      border-radius: 10px;
+    }
+
+    .btn-custom {
+      background: white;
+      color: #69a7df;
+      border: none;
+      padding: 14px 35px;
+      font-weight: 600;
+      transition: 0.4s;
+      border-radius: 5px;
+    }
+
+    .btn-custom:hover {
+      background: black;
+      color: white;
+      transform: scale(1.05);
+    }
+
+    /* SECTION TITLE */
+
+    .section-title {
+      position: relative;
+      display: inline-block;
+      margin-bottom: 40px;
+      font-weight: 700;
+    }
+
+    .section-title::after {
+      content: "";
+      position: absolute;
+      width: 200px;
+      height: 3px;
+      background: #b6b9bc;
+      left: 50%;
+      bottom: -15px;
+      transform: translateX(-50%);
+      border-radius: 10px;
+    }
+
+    .section-text {
+      color: #666;
+      font-weight: 600;
+      line-height: 1.8;
+    }
+
+    /* FEATURES */
+
+    .feature-section {
+      background: #69a7df;
+      padding: 100px 0;
+    }
+
+    .feature-box {
+      text-align: center;
+      color: white;
+      padding: 20px;
+      transition: 0.5s;
+    }
+
+    .feature-box:hover {
+      transform: translateY(-10px);
+    }
+
+    .feature-box i {
+      width: 120px;
+      height: 120px;
+      border: 2px solid white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 50px;
+      margin: auto;
+      margin-bottom: 35px;
+      position: relative;
+    }
+
+    .feature-box i::after {
+      content: "";
+      position: absolute;
+      width: 70px;
+      height: 3px;
+      background: white;
+      bottom: -18px;
+      left: 50%;
+      transform: translateX(-50%);
+      border-radius: 10px;
+    }
+
+    .feature-box h4 {
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .feature-box p {
+      line-height: 1.8;
+    }
+    .feature-icon{
+    width: 120px;
+    height: 120px;
+    border: 2px solid rgba(255,255,255,0.7);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    position: relative;
+}
+
+.feature-icon img{
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.line{
+    width: 60px;
+    height: 2px;
+    background: #ffffff;
+    margin: 15px auto 20px;
+}
+.feature-box i,
+.feature-icon img{
+    margin-bottom: 15px;
+}
+
+.feature-box h4{
+    margin-bottom: 10px;
+}
+
+    /* VISIT SECTION */
+
+    .visit-section {
+      background: #222;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+
+    .visit-section h2 {
+      font-size: 45px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .visit-section p {
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    /* GALLERY */
+
+    .gallery {
+      padding: 100px 0;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      transition: 0.5s;
+      border-radius: 10px;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* NEWS */
+
+    .news-section {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .news-section h2 {
+      font-size: 45px;
+      line-height: 1.5;
+    }
+
+    /* FOOTER */
+
+    footer {
+      text-align: center;
+      padding: 40px 0;
+      background: #f5f5f5;
+    }
+
+    footer i {
+      font-size: 22px;
+      margin: 0 10px;
+      color: #444;
+      transition: 0.4s;
+      cursor: pointer;
+    }
+
+    footer i:hover {
+      color: #69a7df;
+      transform: scale(1.2);
+    }
+
+   .suit-icon{
+    width: 90px;
+    height: 90px;
+}
+
+    /* ================= RESPONSIVE ================= */
+
+    @media (max-width: 992px) {
+
+      .hero {
+        padding: 120px 20px 80px;
+        text-align: center;
+      }
+
+      .hero-content {
+        margin-top: 40px;
+      }
+
+      .hero-content h2 {
+        font-size: 42px;
+      }
+
+      .small-line {
+        margin: 20px auto;
+      }
+
+      .feature-box {
+        margin-bottom: 40px;
+      }
+
+      .gallery img {
+        height: 220px;
+      }
+
+      .news-section h2 {
+        font-size: 35px;
+      }
+    }
+
+    @media (max-width: 768px) {
+
+      .logo {
+        left: 20px;
+        top: 20px;
+        font-size: 22px;
+      }
+
+      .logo span {
+        font-size: 10px;
+      }
+
+      .hero {
+        padding: 120px 15px 60px;
+      }
+
+      .hero-content {
+        text-align: center;
+      }
+
+      .hero-content h2 {
+        font-size: 32px;
+      }
+
+      .hero-content p {
+        font-size: 15px;
+      }
+
+      .hero-img img {
+        max-width: 300px;
+      }
+
+      .btn-custom {
+        width: 100%;
+        padding: 12px;
+      }
+
+      .section-title {
+        font-size: 24px;
+      }
+
+      .section-title::after {
+        width: 120px;
+      }
+
+      .feature-section {
+        padding: 70px 20px;
+      }
+
+      .feature-box i {
+        width: 90px;
+        height: 90px;
+        font-size: 35px;
+      }
+
+      .visit-section {
+        padding: 70px 15px;
+      }
+
+      .visit-section h2 {
+        font-size: 28px;
+      }
+
+      .visit-section p {
+        font-size: 15px;
+      }
+
+      .gallery {
+        padding: 70px 15px;
+      }
+
+      .gallery img {
+        height: 180px;
+      }
+
+      .news-section {
+        padding: 70px 15px;
+      }
+
+      .news-section h2 {
+        font-size: 24px;
+      }
+    }
+
+    @media (max-width: 480px) {
+
+      .hero-content h2 {
+        font-size: 26px;
+      }
+
+      .section-title {
+        font-size: 20px;
+      }
+
+      .visit-section h2 {
+        font-size: 22px;
+      }
+
+      .news-section h2 {
+        font-size: 20px;
+      }
+
+      .gallery img {
+        height: 150px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+
+  
+<section class="loog">
+    <div class="logo">
+      INDOCHINO
+      <span>MADE TO MEASURE</span>
+    </div>
+    </section>
+    <section class="hero">
+
+    <div class="container">
+
+      <div class="row align-items-center">
+
+        <div class="col-lg-6 hero-img text-center"
+          data-aos="fade-right">
+
+          <img src="men.png" alt="">
+
+        </div>
+
+        <div class="col-lg-6 hero-content"
+          data-aos="fade-left">
+
+          <h2>THE TAILOR IS IN</h2>
+
+          <p>
+            The ultimate custom menswear experience <br>
+            is now open in <b>Chinook Center</b>
+          </p>
+
+          <div class="small-line"></div>
+
+          <p>
+            Visit us by April 30 to be entered in a draw
+            for a perfectly tailored wardrobe.
+          </p>
+
+          <button class="btn btn-custom mt-3">
+            BOOK AN APPOINTMENT
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section class="py-5 text-center">
+
+    <div class="container">
+
+      <h3 class="section-title"
+        data-aos="zoom-in">
+        THE MADE TO MEASURE DIFFERENCE
+      </h3>
+
+      <p class="section-text"
+        data-aos="fade-up">
+
+        We create suits and shirts customized to your exact measurements and
+        personal style at excellent prices.
+
+      </p>
+
+      <button class="btn btn-outline-primary mt-4 px-5 py-3">
+        SEE THE SUITS
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- FEATURES -->
+
+ <section class="feature-section">
+
+  <div class="container">
+
+    <div class="row text-center">
+
+      <!-- BOX 1 -->
+
+      <div class="col-lg-4 col-md-6 mb-5">
+
+        <div class="feature-box">
+           <div class="feature-icon " style="margin-bottom: 15px;">
+          <img src="icons8-sewing-tape-measure-50.png" alt="" >
+        </div>
+         
+          <h4>COME SEE US</h4>
+
+           <div class="line"></div>
+
+          <p>
+            Schedule an appointment with a style guide.
+            We'll take your measurements and walk you
+                  through all your suiting options.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- BOX 2 -->
+
+      <div class="col-lg-4 col-md-6 mb-5">
+
+        <div class="feature-box">
+
+          <!-- <i class="bi bi-grid-3x3-gap"></i> -->
+            <div class="feature-icon" style="margin-bottom: 15px;">
+    <img src="icons8-cloth-100.png" alt="">
+</div>
+
+
+          <h4>MAKE IT YOUR OWN</h4>
+           <div class="line"></div>
+
+          <p>
+           Choose the fabrics you love and the 
+           customizations you can't live without-
+           everything from lapels and linings to monograms 
+           and contrast buttonhole sitching.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- BOX 3 -->
+
+      <div class="col-lg-4 col-md-6 mb-5">
+
+        <div class="feature-box">
+            <div class="feature-icon" style="margin-bottom: 15px;">
+    <img src="icons8-suit-100.png" alt="">
+</div>
+
+          <h4>PERFECT THE FIT</h4>
+
+           <div class="line"></div>
+
+          <p>
+           When your suit arrives in around four weeks,
+           come back to our showroom for any final
+           alterations-our expert taillors will ensure your
+           garment fits just 
+           right.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+  <!-- VISIT -->
+
+  <section class="visit-section">
+
+    <div class="container">
+
+      <h2 data-aos="fade-down">
+        VISIT US AT CHINOOK CENTER
+      </h2>
+
+      <p data-aos="fade-up">
+        <b>
+          Mon to Sat : 9:30 - 9 <br>
+          Sunday : 11 - 7 <br>
+          Across From Lululemon On level 1
+        </b>
+      </p>
+
+      <p class="mt-4">
+        <b>Grand Opening On April 6</b>
+      </p>
+
+      <button class="btn btn-custom mt-4">
+        BOOK AN APPOINTMENT
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- GALLERY -->
+
+  <section class="gallery text-center">
+
+    <div class="container">
+
+      <h2 class="section-title">
+        #INDOCHINO
+      </h2>
+
+      <div class="row g-4 mt-3">
+
+        <div class="col-lg-3 col-md-4 col-6">
+          <img src="img1.jpg" alt="">
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-6">
+          <img src="img2.jpg" alt="">
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-6">
+          <img src="img5.jpg" alt="">
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-6">
+          <img src="img4.jpg" alt="">
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-6">
+          <img src="pic7.jpg" alt="">
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-6">
+          <img src="pic4.jpg" alt="">
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-6">
+          <img src="pic5.jpg" alt="">
+        </div>
+
+        <div class="col-lg-3 col-md-4 col-6">
+          <img src="pic6.jpg" alt="">
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- NEWS -->
+
+  <section class="news-section">
+
+    <div class="container">
+
+      <h4 class="mb-5">
+        <b>INDOCHINO IN THE NEWS</b>
+      </h4>
+
+      <h2>
+        "Indochino: The It's-Too-Good-To-Be-True
+        Custom Suit."
+      </h2>
+
+      <p class="mt-4">— Forbes</p>
+
+      <button class="btn btn-custom mt-4">
+        BOOK AN APPOINTMENT
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>Follow Us</p>
+
+    <div class="mt-3">
+
+      <i class="bi bi-facebook"></i>
+      <i class="bi bi-twitter"></i>
+      <i class="bi bi-instagram"></i>
+
+    </div>
+
+    <p class="mt-4">
+      Copyright © 2025 Fashion Brand
+    </p>
+
+  </footer>
+
+  <!-- Bootstrap JS -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- AOS JS -->
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+    AOS.init({
+      once: false,
+      duration: 1200
+    });
+  </script>
+
+</body>
+
+</html>
